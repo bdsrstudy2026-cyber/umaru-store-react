@@ -1,0 +1,640 @@
+/* =====================================================
+   Estilos propios de cada página
+   ===================================================== */
+
+/* ---------- Secciones generales ---------- */
+
+.seccion {
+    padding: 70px 0;
+}
+
+.seccion--gris {
+    background-color: #ededed;
+}
+
+.seccion__cabecera {
+    max-width: 640px;
+    margin: 0 auto 36px;
+    text-align: center;
+}
+
+.seccion__cabecera p {
+    margin-top: 16px;
+    font-size: 1.1rem;
+}
+
+.seccion__pie {
+    margin-top: 36px;
+    text-align: center;
+}
+
+.pagina {
+    padding-top: 50px;
+}
+
+.pagina__cabecera {
+    max-width: 680px;
+    margin: 0 auto 36px;
+    text-align: center;
+}
+
+.pagina__cabecera p {
+    margin-top: 16px;
+    font-size: 1.1rem;
+}
+
+.nota {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.nota a {
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+/* ---------- Inicio: hero ---------- */
+
+.hero {
+    padding: 60px 0 70px;
+    background-color: #f9fbfb;
+}
+
+.hero__interior {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero__titulo {
+    font-size: 3.4rem;
+    font-weight: 800;
+}
+
+.hero__descripcion {
+    max-width: 520px;
+    margin: 20px 0 30px;
+    font-size: 1.15rem;
+    color: #333333;
+}
+
+.hero__botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.hero__imagenes {
+    position: relative;
+    height: 520px;
+}
+
+.hero__foto {
+    position: absolute;
+    object-fit: cover;
+    border-radius: 45px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+}
+
+.hero__foto--grande {
+    top: 0;
+    left: 0;
+    width: 58%;
+    height: 78%;
+}
+
+.hero__foto--a {
+    top: 12%;
+    right: 0;
+    width: 38%;
+    height: 40%;
+}
+
+.hero__foto--b {
+    right: 6%;
+    bottom: 0;
+    width: 44%;
+    height: 44%;
+    border: 6px solid #f9fbfb;
+}
+
+/* ---------- Inicio: beneficios ---------- */
+
+.beneficios {
+    background-color: #ef8958;
+}
+
+.beneficios__lista {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 26px 0;
+}
+
+.beneficio {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.beneficio__icono {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background-color: #1f1f1f;
+    color: #ef8958;
+}
+
+.beneficio__titulo {
+    font-size: 1.1rem;
+}
+
+.beneficio p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* ---------- Inicio: categorías ---------- */
+
+.categorias {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.categoria {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.categoria img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+a.categoria:hover img {
+    transform: scale(1.06);
+}
+
+.categoria__nombre {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 60px 20px 18px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0));
+    color: #ffffff;
+    font-family: 'Urbanist', Arial, Helvetica, sans-serif;
+    font-size: 1.9rem;
+    font-weight: 800;
+    text-align: center;
+}
+
+.categoria--pronto img {
+    filter: grayscale(0.8);
+}
+
+.categoria__pronto {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    padding: 5px 14px;
+    border-radius: 20px;
+    background-color: #ffffff;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+/* ---------- Inicio: promos ---------- */
+
+.promos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+}
+
+.promo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.promo img {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    object-fit: cover;
+}
+
+.promo__texto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 14px;
+    padding: 26px 22px;
+}
+
+.promo__texto .titulo {
+    font-size: 1.7rem;
+}
+
+/* ---------- Closet: galería ---------- */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 240px;
+    grid-auto-flow: dense;
+    gap: 14px;
+}
+
+.galeria__item {
+    padding: 0;
+    overflow: hidden;
+    border: none;
+    border-radius: 14px;
+    background-color: #ededed;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.galeria__item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s;
+}
+
+.galeria__item:hover img {
+    transform: scale(1.1);
+}
+
+.galeria__item--6 {
+    grid-column: span 2;
+}
+
+.galeria__item--7 {
+    grid-column: span 2;
+}
+
+.visor {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+}
+
+.visor img {
+    width: 100%;
+    max-height: 80vh;
+    object-fit: contain;
+    background-color: #f5f5f5;
+    border-radius: 18px 0 0 18px;
+}
+
+.visor__info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 14px;
+    padding: 30px 28px;
+}
+
+/* ---------- Armá tu outfit ---------- */
+
+.outfit {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    align-items: start;
+    gap: 36px;
+}
+
+.outfit__grupo {
+    margin-bottom: 14px;
+    font-size: 1.4rem;
+}
+
+.outfit__opciones section {
+    margin-bottom: 34px;
+}
+
+.outfit__lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 14px;
+}
+
+.opcion {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px 8px 12px;
+    border: 3px solid transparent;
+    border-radius: 14px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    text-align: left;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.opcion:hover {
+    transform: translateY(-3px);
+}
+
+.opcion--activa {
+    border-color: #ef8958;
+}
+
+.opcion img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.opcion__nombre {
+    font-size: 0.88rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.opcion__precio {
+    font-size: 0.85rem;
+    color: #555555;
+}
+
+.opcion__check {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: #ef8958;
+}
+
+.resumen {
+    position: sticky;
+    top: 96px;
+    padding: 22px;
+    border-radius: 18px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.resumen__titulo {
+    margin-bottom: 14px;
+    font-size: 1.5rem;
+}
+
+.resumen__vacio {
+    margin-bottom: 18px;
+    color: #555555;
+}
+
+.resumen__lista {
+    margin-bottom: 14px;
+}
+
+.pieza {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #e3e3e3;
+}
+
+.pieza img {
+    width: 64px;
+    height: 72px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.pieza__grupo {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #b8501a;
+}
+
+.pieza__nombre {
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.pieza__fila {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.pieza__fila select {
+    padding: 5px 8px;
+    border: 2px solid #cfcfcf;
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-size: 0.88rem;
+}
+
+.pieza__precio {
+    font-size: 0.92rem;
+    font-weight: 700;
+}
+
+.resumen__total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    font-size: 1.15rem;
+}
+
+.resumen__ok {
+    margin-top: 10px;
+    font-weight: 700;
+    text-align: center;
+    color: #1b7a43;
+}
+
+.resumen__extras {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 12px;
+}
+
+/* ---------- Contacto ---------- */
+
+.contacto {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    align-items: start;
+    gap: 40px;
+}
+
+.formulario {
+    padding: 28px;
+    border-radius: 18px;
+    background-color: #f9fbfb;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.redes-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.redes-contacto__titulo {
+    font-size: 1.4rem;
+}
+
+.red {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 20px;
+    border-radius: 16px;
+    background-color: #ffffff;
+    font-weight: 700;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.red:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+
+/* ---------- Responsive ---------- */
+
+@media screen and (max-width: 992px) {
+    .hero__interior {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .hero__titulo {
+        font-size: 2.6rem;
+    }
+
+    .hero__imagenes {
+        height: 440px;
+    }
+
+    .beneficios__lista {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .categorias {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .categoria img {
+        height: 360px;
+    }
+
+    .promos {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .outfit {
+        grid-template-columns: 1fr;
+    }
+
+    .resumen {
+        position: static;
+    }
+
+    .contacto {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .seccion {
+        padding: 50px 0;
+    }
+
+    .titulo {
+        font-size: 1.9rem;
+    }
+
+    .hero__titulo {
+        font-size: 2.1rem;
+    }
+
+    .hero__imagenes {
+        height: 340px;
+    }
+
+    .hero__foto {
+        border-radius: 28px;
+    }
+
+    .categorias {
+        grid-template-columns: 1fr;
+    }
+
+    .categoria img {
+        height: 320px;
+    }
+
+    .promo {
+        grid-template-columns: 1fr;
+    }
+
+    .promo img {
+        min-height: 0;
+        height: 220px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 180px;
+    }
+
+    .visor {
+        grid-template-columns: 1fr;
+    }
+
+    .visor img {
+        max-height: 55vh;
+        border-radius: 18px 18px 0 0;
+    }
+
+    .formulario {
+        padding: 20px;
+    }
+}

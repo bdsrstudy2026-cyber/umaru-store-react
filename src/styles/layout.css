@@ -1,0 +1,212 @@
+/* =====================================================
+   Cabecera, menú y pie de página
+   ===================================================== */
+
+.cabecera {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #f9fbfb;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.cabecera__interior {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 8px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo__texto {
+    padding: 4px 10px;
+    border-radius: 5px;
+    background-color: #ef8958;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: auto;
+}
+
+.menu__enlace {
+    padding: 10px 16px;
+    border-radius: 30px;
+    font-weight: 700;
+    transition: background-color 0.2s;
+}
+
+.menu__enlace:hover {
+    background-color: #fbe0d1;
+}
+
+.menu__enlace.active {
+    background-color: #ef8958;
+}
+
+.cabecera__acciones {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.boton-icono {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background: none;
+    transition: background-color 0.2s;
+}
+
+.boton-icono:hover {
+    background-color: #fbe0d1;
+}
+
+.boton-icono--menu {
+    display: none;
+}
+
+.insignia {
+    position: absolute;
+    top: 2px;
+    right: 0;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 5px;
+    border-radius: 10px;
+    background-color: #1f1f1f;
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    line-height: 20px;
+    text-align: center;
+}
+
+/* ---------- Pie de página ---------- */
+
+.pie {
+    margin-top: 60px;
+    background-color: #1f1f1f;
+    color: #f2f2f2;
+}
+
+.pie__interior {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 0 30px;
+}
+
+.pie__marca img {
+    margin-bottom: 14px;
+    border-radius: 12px;
+}
+
+.pie__marca p {
+    max-width: 320px;
+    color: #cfcfcf;
+}
+
+.pie__titulo {
+    margin-bottom: 14px;
+    font-size: 1.05rem;
+    color: #ef8958;
+}
+
+.pie li {
+    margin-bottom: 8px;
+}
+
+.pie a {
+    color: #e6e6e6;
+}
+
+.pie a:hover {
+    color: #ef8958;
+}
+
+.pie__redes a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pie__copy {
+    padding: 18px 5%;
+    border-top: 1px solid #3a3a3a;
+    font-size: 0.9rem;
+    text-align: center;
+    color: #bdbdbd;
+}
+
+/* ---------- Responsive ---------- */
+
+@media screen and (max-width: 992px) {
+    .boton-icono--menu {
+        display: inline-flex;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 4% 16px;
+        background-color: #f9fbfb;
+        box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .menu--abierto {
+        display: flex;
+    }
+
+    .menu__enlace {
+        padding: 14px 16px;
+    }
+
+    .cabecera__acciones {
+        margin-left: auto;
+    }
+
+    .pie__interior {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .pie__marca {
+        grid-column: 1 / -1;
+    }
+}
+
+@media screen and (max-width: 520px) {
+    .pie__interior {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+}
