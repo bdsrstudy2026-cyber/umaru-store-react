@@ -14,7 +14,7 @@ npm run build    # genera la carpeta dist para publicar
 - `src/data/tienda.js`: número de WhatsApp (el actual es de ejemplo) y enlaces de redes.
 - `src/data/productos.js`: productos, precios (de ejemplo), tallas y géneros.
 - `src/data/closet.js`: piezas de la colección anterior.
-- Las imágenes están en `src/assets/img`.
+- Las imágenes están en `src/docs/img`.
 
 ## Estructura
 - `src/pages`: Inicio, Catálogo, Closet, Armá tu outfit, Contacto y 404.
